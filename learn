@@ -1,0 +1,8 @@
+npm init -y
+npm install ejs express
+npm i --save-dev nodemon
+npm i dotenv
+npm i bcrypt - hash password
+npm i passport passport-local
+npm i express-session express-flash
+npm i method-override - for logout(delete)
